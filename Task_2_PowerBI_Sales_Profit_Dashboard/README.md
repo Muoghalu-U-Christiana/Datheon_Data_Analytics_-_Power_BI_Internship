@@ -24,7 +24,7 @@ An interactive, two-page Power BI dashboard that turns raw Superstore sales reco
 
 | Executive Summary | Profit Analysis |
 |---|---|
-| ![Executive Dashboard](image/Page1_Executive_Dashboard.jpg) | ![Profit Analysis](image/Page2_Profit_Analysis.jpg) |
+| ![Executive Dashboard](Page1_Executive_Dashboard.png) | ![Profit Analysis](Page2_Profit_Analysis.png) |
 
 ---
 
