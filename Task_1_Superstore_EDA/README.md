@@ -1,7 +1,5 @@
 # Superstore Sales Analysis: Exploratory Data Analysis
 
-**Datheon Internship Project, Task 1**
-
 ## Project Overview
 This project is an Exploratory Data Analysis (EDA) of Superstore retail sales data. It examines customer purchase volume, monthly seasonality, category-wise revenue, and discount sensitivity, and turns the results into business takeaways and recommendations.
 
@@ -49,6 +47,8 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook
 ## Limitations
 The analysis is descriptive and does not prove causation. Seasonality rests on four years of data (2015-2018), and customer sales ranking is not the same as customer lifetime value.
 
-## Intern
+## Prepared by
 
 **Muoghalu .U. Christiana**
+
+Data Analytics & Power BI Intern, Datheon
