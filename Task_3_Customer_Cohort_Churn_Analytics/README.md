@@ -95,7 +95,7 @@ See the full report in the `reports/` folder.
 - Results show association, not causation. Proposed interventions should be tested before a full rollout.
 - Retention figures for late months and small groups (such as two-year contracts in the first 24 months) rest on few customers.
 
-## Intern
+## Prepared by
 
 **Muoghalu Ukamaka Christiana**
 
