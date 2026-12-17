@@ -194,7 +194,7 @@ Avg Discount % = AVERAGE('Fact Orders'[Discount])
 
 ---
 
-## Author
+## Prepared by
 
 **Muoghalu Ukamaka Christiana**
 
