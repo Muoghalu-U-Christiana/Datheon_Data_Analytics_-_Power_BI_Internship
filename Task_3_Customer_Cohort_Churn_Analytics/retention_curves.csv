@@ -1,0 +1,721 @@
+Dimension,Segment,Month,Retention
+Contract,Month-to-month,1,0.9019
+Contract,Month-to-month,2,0.8686
+Contract,Month-to-month,3,0.8417
+Contract,Month-to-month,4,0.8175
+Contract,Month-to-month,5,0.7983
+Contract,Month-to-month,6,0.7858
+Contract,Month-to-month,7,0.7699
+Contract,Month-to-month,8,0.7564
+Contract,Month-to-month,9,0.7413
+Contract,Month-to-month,10,0.7257
+Contract,Month-to-month,11,0.7151
+Contract,Month-to-month,12,0.7031
+Contract,Month-to-month,13,0.6893
+Contract,Month-to-month,14,0.6804
+Contract,Month-to-month,15,0.666
+Contract,Month-to-month,16,0.6548
+Contract,Month-to-month,17,0.6449
+Contract,Month-to-month,18,0.6357
+Contract,Month-to-month,19,0.6288
+Contract,Month-to-month,20,0.6208
+Contract,Month-to-month,21,0.6139
+Contract,Month-to-month,22,0.6031
+Contract,Month-to-month,23,0.5973
+Contract,Month-to-month,24,0.5859
+Contract,Month-to-month,25,0.5767
+Contract,Month-to-month,26,0.5688
+Contract,Month-to-month,27,0.5617
+Contract,Month-to-month,28,0.5561
+Contract,Month-to-month,29,0.5475
+Contract,Month-to-month,30,0.5386
+Contract,Month-to-month,31,0.5301
+Contract,Month-to-month,32,0.5187
+Contract,Month-to-month,33,0.5135
+Contract,Month-to-month,34,0.5061
+Contract,Month-to-month,35,0.4977
+Contract,Month-to-month,36,0.4911
+Contract,Month-to-month,37,0.4807
+Contract,Month-to-month,38,0.4737
+Contract,Month-to-month,39,0.4666
+Contract,Month-to-month,40,0.4576
+Contract,Month-to-month,41,0.4492
+Contract,Month-to-month,42,0.4386
+Contract,Month-to-month,43,0.4286
+Contract,Month-to-month,44,0.4248
+Contract,Month-to-month,45,0.4219
+Contract,Month-to-month,46,0.4147
+Contract,Month-to-month,47,0.4006
+Contract,Month-to-month,48,0.3973
+Contract,Month-to-month,49,0.3856
+Contract,Month-to-month,50,0.3758
+Contract,Month-to-month,51,0.3681
+Contract,Month-to-month,52,0.3615
+Contract,Month-to-month,53,0.3528
+Contract,Month-to-month,54,0.3454
+Contract,Month-to-month,55,0.3359
+Contract,Month-to-month,56,0.3307
+Contract,Month-to-month,57,0.3213
+Contract,Month-to-month,58,0.3131
+Contract,Month-to-month,59,0.3043
+Contract,Month-to-month,60,0.2972
+Contract,Month-to-month,61,0.2889
+Contract,Month-to-month,62,0.2858
+Contract,Month-to-month,63,0.2791
+Contract,Month-to-month,64,0.2791
+Contract,Month-to-month,65,0.2611
+Contract,Month-to-month,66,0.2327
+Contract,Month-to-month,67,0.2261
+Contract,Month-to-month,68,0.201
+Contract,Month-to-month,69,0.1655
+Contract,Month-to-month,70,0.1504
+Contract,Month-to-month,71,0.129
+Contract,Month-to-month,72,0.129
+Contract,One year,1,1.0
+Contract,One year,2,0.9986
+Contract,One year,3,0.9986
+Contract,One year,4,0.9979
+Contract,One year,5,0.9973
+Contract,One year,6,0.9973
+Contract,One year,7,0.9966
+Contract,One year,8,0.9959
+Contract,One year,9,0.9952
+Contract,One year,10,0.9952
+Contract,One year,11,0.9944
+Contract,One year,12,0.9908
+Contract,One year,13,0.9901
+Contract,One year,14,0.9893
+Contract,One year,15,0.9893
+Contract,One year,16,0.9893
+Contract,One year,17,0.9878
+Contract,One year,18,0.9863
+Contract,One year,19,0.9839
+Contract,One year,20,0.9839
+Contract,One year,21,0.9823
+Contract,One year,22,0.9791
+Contract,One year,23,0.9783
+Contract,One year,24,0.9783
+Contract,One year,25,0.9749
+Contract,One year,26,0.9749
+Contract,One year,27,0.9749
+Contract,One year,28,0.9731
+Contract,One year,29,0.9731
+Contract,One year,30,0.9721
+Contract,One year,31,0.9702
+Contract,One year,32,0.9693
+Contract,One year,33,0.9644
+Contract,One year,34,0.9634
+Contract,One year,35,0.9603
+Contract,One year,36,0.9593
+Contract,One year,37,0.9582
+Contract,One year,38,0.9539
+Contract,One year,39,0.9495
+Contract,One year,40,0.9472
+Contract,One year,41,0.9426
+Contract,One year,42,0.9402
+Contract,One year,43,0.9365
+Contract,One year,44,0.934
+Contract,One year,45,0.9302
+Contract,One year,46,0.9249
+Contract,One year,47,0.9235
+Contract,One year,48,0.9165
+Contract,One year,49,0.9108
+Contract,One year,50,0.9093
+Contract,One year,51,0.9061
+Contract,One year,52,0.9028
+Contract,One year,53,0.8906
+Contract,One year,54,0.8777
+Contract,One year,55,0.8739
+Contract,One year,56,0.862
+Contract,One year,57,0.8598
+Contract,One year,58,0.8464
+Contract,One year,59,0.8393
+Contract,One year,60,0.8318
+Contract,One year,61,0.8265
+Contract,One year,62,0.8148
+Contract,One year,63,0.8085
+Contract,One year,64,0.8016
+Contract,One year,65,0.79
+Contract,One year,66,0.7691
+Contract,One year,67,0.7392
+Contract,One year,68,0.7145
+Contract,One year,69,0.692
+Contract,One year,70,0.6439
+Contract,One year,71,0.6439
+Contract,One year,72,0.5681
+Contract,Two year,1,1.0
+Contract,Two year,2,1.0
+Contract,Two year,3,1.0
+Contract,Two year,4,1.0
+Contract,Two year,5,1.0
+Contract,Two year,6,1.0
+Contract,Two year,7,1.0
+Contract,Two year,8,1.0
+Contract,Two year,9,1.0
+Contract,Two year,10,1.0
+Contract,Two year,11,1.0
+Contract,Two year,12,1.0
+Contract,Two year,13,1.0
+Contract,Two year,14,1.0
+Contract,Two year,15,1.0
+Contract,Two year,16,1.0
+Contract,Two year,17,1.0
+Contract,Two year,18,1.0
+Contract,Two year,19,1.0
+Contract,Two year,20,1.0
+Contract,Two year,21,1.0
+Contract,Two year,22,1.0
+Contract,Two year,23,1.0
+Contract,Two year,24,1.0
+Contract,Two year,25,0.9993
+Contract,Two year,26,0.9993
+Contract,Two year,27,0.9993
+Contract,Two year,28,0.9993
+Contract,Two year,29,0.9993
+Contract,Two year,30,0.9993
+Contract,Two year,31,0.9993
+Contract,Two year,32,0.9993
+Contract,Two year,33,0.9987
+Contract,Two year,34,0.9987
+Contract,Two year,35,0.9987
+Contract,Two year,36,0.9987
+Contract,Two year,37,0.9987
+Contract,Two year,38,0.9987
+Contract,Two year,39,0.998
+Contract,Two year,40,0.998
+Contract,Two year,41,0.998
+Contract,Two year,42,0.998
+Contract,Two year,43,0.9972
+Contract,Two year,44,0.9972
+Contract,Two year,45,0.9972
+Contract,Two year,46,0.9965
+Contract,Two year,47,0.9965
+Contract,Two year,48,0.9957
+Contract,Two year,49,0.9949
+Contract,Two year,50,0.9941
+Contract,Two year,51,0.9941
+Contract,Two year,52,0.9933
+Contract,Two year,53,0.9925
+Contract,Two year,54,0.9916
+Contract,Two year,55,0.9908
+Contract,Two year,56,0.9899
+Contract,Two year,57,0.9881
+Contract,Two year,58,0.9871
+Contract,Two year,59,0.9862
+Contract,Two year,60,0.9862
+Contract,Two year,61,0.9832
+Contract,Two year,62,0.9832
+Contract,Two year,63,0.9832
+Contract,Two year,64,0.981
+Contract,Two year,65,0.9786
+Contract,Two year,66,0.9749
+Contract,Two year,67,0.9711
+Contract,Two year,68,0.9683
+Contract,Two year,69,0.9652
+Contract,Two year,70,0.9567
+Contract,Two year,71,0.9468
+Contract,Two year,72,0.9357
+PaymentMethod,Bank transfer (automatic),1,0.9877
+PaymentMethod,Bank transfer (automatic),2,0.9792
+PaymentMethod,Bank transfer (automatic),3,0.9752
+PaymentMethod,Bank transfer (automatic),4,0.9672
+PaymentMethod,Bank transfer (automatic),5,0.9632
+PaymentMethod,Bank transfer (automatic),6,0.9586
+PaymentMethod,Bank transfer (automatic),7,0.9539
+PaymentMethod,Bank transfer (automatic),8,0.9505
+PaymentMethod,Bank transfer (automatic),9,0.945
+PaymentMethod,Bank transfer (automatic),10,0.9423
+PaymentMethod,Bank transfer (automatic),11,0.9381
+PaymentMethod,Bank transfer (automatic),12,0.9311
+PaymentMethod,Bank transfer (automatic),13,0.9297
+PaymentMethod,Bank transfer (automatic),14,0.9283
+PaymentMethod,Bank transfer (automatic),15,0.9233
+PaymentMethod,Bank transfer (automatic),16,0.9211
+PaymentMethod,Bank transfer (automatic),17,0.9182
+PaymentMethod,Bank transfer (automatic),18,0.916
+PaymentMethod,Bank transfer (automatic),19,0.9145
+PaymentMethod,Bank transfer (automatic),20,0.9137
+PaymentMethod,Bank transfer (automatic),21,0.9107
+PaymentMethod,Bank transfer (automatic),22,0.9061
+PaymentMethod,Bank transfer (automatic),23,0.9046
+PaymentMethod,Bank transfer (automatic),24,0.9022
+PaymentMethod,Bank transfer (automatic),25,0.8975
+PaymentMethod,Bank transfer (automatic),26,0.8959
+PaymentMethod,Bank transfer (automatic),27,0.8934
+PaymentMethod,Bank transfer (automatic),28,0.8918
+PaymentMethod,Bank transfer (automatic),29,0.8893
+PaymentMethod,Bank transfer (automatic),30,0.8868
+PaymentMethod,Bank transfer (automatic),31,0.8859
+PaymentMethod,Bank transfer (automatic),32,0.8816
+PaymentMethod,Bank transfer (automatic),33,0.8808
+PaymentMethod,Bank transfer (automatic),34,0.8808
+PaymentMethod,Bank transfer (automatic),35,0.879
+PaymentMethod,Bank transfer (automatic),36,0.8781
+PaymentMethod,Bank transfer (automatic),37,0.8744
+PaymentMethod,Bank transfer (automatic),38,0.8716
+PaymentMethod,Bank transfer (automatic),39,0.8707
+PaymentMethod,Bank transfer (automatic),40,0.8688
+PaymentMethod,Bank transfer (automatic),41,0.864
+PaymentMethod,Bank transfer (automatic),42,0.861
+PaymentMethod,Bank transfer (automatic),43,0.859
+PaymentMethod,Bank transfer (automatic),44,0.858
+PaymentMethod,Bank transfer (automatic),45,0.858
+PaymentMethod,Bank transfer (automatic),46,0.8538
+PaymentMethod,Bank transfer (automatic),47,0.8496
+PaymentMethod,Bank transfer (automatic),48,0.8474
+PaymentMethod,Bank transfer (automatic),49,0.8418
+PaymentMethod,Bank transfer (automatic),50,0.8396
+PaymentMethod,Bank transfer (automatic),51,0.8384
+PaymentMethod,Bank transfer (automatic),52,0.836
+PaymentMethod,Bank transfer (automatic),53,0.8286
+PaymentMethod,Bank transfer (automatic),54,0.8236
+PaymentMethod,Bank transfer (automatic),55,0.821
+PaymentMethod,Bank transfer (automatic),56,0.817
+PaymentMethod,Bank transfer (automatic),57,0.8128
+PaymentMethod,Bank transfer (automatic),58,0.8086
+PaymentMethod,Bank transfer (automatic),59,0.8042
+PaymentMethod,Bank transfer (automatic),60,0.8042
+PaymentMethod,Bank transfer (automatic),61,0.8042
+PaymentMethod,Bank transfer (automatic),62,0.8042
+PaymentMethod,Bank transfer (automatic),63,0.8025
+PaymentMethod,Bank transfer (automatic),64,0.8025
+PaymentMethod,Bank transfer (automatic),65,0.7951
+PaymentMethod,Bank transfer (automatic),66,0.7931
+PaymentMethod,Bank transfer (automatic),67,0.791
+PaymentMethod,Bank transfer (automatic),68,0.784
+PaymentMethod,Bank transfer (automatic),69,0.7735
+PaymentMethod,Bank transfer (automatic),70,0.7616
+PaymentMethod,Bank transfer (automatic),71,0.7546
+PaymentMethod,Bank transfer (automatic),72,0.7452
+PaymentMethod,Credit card (automatic),1,0.9928
+PaymentMethod,Credit card (automatic),2,0.9841
+PaymentMethod,Credit card (automatic),3,0.9754
+PaymentMethod,Credit card (automatic),4,0.9713
+PaymentMethod,Credit card (automatic),5,0.9673
+PaymentMethod,Credit card (automatic),6,0.9638
+PaymentMethod,Credit card (automatic),7,0.961
+PaymentMethod,Credit card (automatic),8,0.9576
+PaymentMethod,Credit card (automatic),9,0.9541
+PaymentMethod,Credit card (automatic),10,0.9498
+PaymentMethod,Credit card (automatic),11,0.9462
+PaymentMethod,Credit card (automatic),12,0.9448
+PaymentMethod,Credit card (automatic),13,0.9426
+PaymentMethod,Credit card (automatic),14,0.9404
+PaymentMethod,Credit card (automatic),15,0.936
+PaymentMethod,Credit card (automatic),16,0.9307
+PaymentMethod,Credit card (automatic),17,0.9292
+PaymentMethod,Credit card (automatic),18,0.9262
+PaymentMethod,Credit card (automatic),19,0.9231
+PaymentMethod,Credit card (automatic),20,0.9216
+PaymentMethod,Credit card (automatic),21,0.9216
+PaymentMethod,Credit card (automatic),22,0.9184
+PaymentMethod,Credit card (automatic),23,0.9176
+PaymentMethod,Credit card (automatic),24,0.9128
+PaymentMethod,Credit card (automatic),25,0.9111
+PaymentMethod,Credit card (automatic),26,0.9111
+PaymentMethod,Credit card (automatic),27,0.9094
+PaymentMethod,Credit card (automatic),28,0.9077
+PaymentMethod,Credit card (automatic),29,0.9051
+PaymentMethod,Credit card (automatic),30,0.9016
+PaymentMethod,Credit card (automatic),31,0.899
+PaymentMethod,Credit card (automatic),32,0.8945
+PaymentMethod,Credit card (automatic),33,0.8927
+PaymentMethod,Credit card (automatic),34,0.8908
+PaymentMethod,Credit card (automatic),35,0.8881
+PaymentMethod,Credit card (automatic),36,0.8871
+PaymentMethod,Credit card (automatic),37,0.8852
+PaymentMethod,Credit card (automatic),38,0.8804
+PaymentMethod,Credit card (automatic),39,0.8764
+PaymentMethod,Credit card (automatic),40,0.8725
+PaymentMethod,Credit card (automatic),41,0.8715
+PaymentMethod,Credit card (automatic),42,0.8684
+PaymentMethod,Credit card (automatic),43,0.8663
+PaymentMethod,Credit card (automatic),44,0.8663
+PaymentMethod,Credit card (automatic),45,0.8621
+PaymentMethod,Credit card (automatic),46,0.8599
+PaymentMethod,Credit card (automatic),47,0.8588
+PaymentMethod,Credit card (automatic),48,0.8554
+PaymentMethod,Credit card (automatic),49,0.8507
+PaymentMethod,Credit card (automatic),50,0.8496
+PaymentMethod,Credit card (automatic),51,0.8483
+PaymentMethod,Credit card (automatic),52,0.8471
+PaymentMethod,Credit card (automatic),53,0.8445
+PaymentMethod,Credit card (automatic),54,0.8392
+PaymentMethod,Credit card (automatic),55,0.8392
+PaymentMethod,Credit card (automatic),56,0.8365
+PaymentMethod,Credit card (automatic),57,0.835
+PaymentMethod,Credit card (automatic),58,0.8307
+PaymentMethod,Credit card (automatic),59,0.8307
+PaymentMethod,Credit card (automatic),60,0.8307
+PaymentMethod,Credit card (automatic),61,0.8274
+PaymentMethod,Credit card (automatic),62,0.8274
+PaymentMethod,Credit card (automatic),63,0.8274
+PaymentMethod,Credit card (automatic),64,0.8218
+PaymentMethod,Credit card (automatic),65,0.8198
+PaymentMethod,Credit card (automatic),66,0.8012
+PaymentMethod,Credit card (automatic),67,0.7902
+PaymentMethod,Credit card (automatic),68,0.7878
+PaymentMethod,Credit card (automatic),69,0.7825
+PaymentMethod,Credit card (automatic),70,0.7703
+PaymentMethod,Credit card (automatic),71,0.763
+PaymentMethod,Credit card (automatic),72,0.7577
+PaymentMethod,Electronic check,1,0.9066
+PaymentMethod,Electronic check,2,0.8742
+PaymentMethod,Electronic check,3,0.8497
+PaymentMethod,Electronic check,4,0.8269
+PaymentMethod,Electronic check,5,0.8098
+PaymentMethod,Electronic check,6,0.7985
+PaymentMethod,Electronic check,7,0.7851
+PaymentMethod,Electronic check,8,0.7716
+PaymentMethod,Electronic check,9,0.7598
+PaymentMethod,Electronic check,10,0.7449
+PaymentMethod,Electronic check,11,0.7358
+PaymentMethod,Electronic check,12,0.727
+PaymentMethod,Electronic check,13,0.7124
+PaymentMethod,Electronic check,14,0.7033
+PaymentMethod,Electronic check,15,0.6925
+PaymentMethod,Electronic check,16,0.6843
+PaymentMethod,Electronic check,17,0.6754
+PaymentMethod,Electronic check,18,0.667
+PaymentMethod,Electronic check,19,0.6601
+PaymentMethod,Electronic check,20,0.6526
+PaymentMethod,Electronic check,21,0.6456
+PaymentMethod,Electronic check,22,0.6374
+PaymentMethod,Electronic check,23,0.632
+PaymentMethod,Electronic check,24,0.6241
+PaymentMethod,Electronic check,25,0.6173
+PaymentMethod,Electronic check,26,0.6091
+PaymentMethod,Electronic check,27,0.6046
+PaymentMethod,Electronic check,28,0.6001
+PaymentMethod,Electronic check,29,0.5942
+PaymentMethod,Electronic check,30,0.5888
+PaymentMethod,Electronic check,31,0.582
+PaymentMethod,Electronic check,32,0.5757
+PaymentMethod,Electronic check,33,0.5701
+PaymentMethod,Electronic check,34,0.5651
+PaymentMethod,Electronic check,35,0.5585
+PaymentMethod,Electronic check,36,0.5531
+PaymentMethod,Electronic check,37,0.5463
+PaymentMethod,Electronic check,38,0.5431
+PaymentMethod,Electronic check,39,0.5368
+PaymentMethod,Electronic check,40,0.5319
+PaymentMethod,Electronic check,41,0.5253
+PaymentMethod,Electronic check,42,0.5194
+PaymentMethod,Electronic check,43,0.5115
+PaymentMethod,Electronic check,44,0.5088
+PaymentMethod,Electronic check,45,0.507
+PaymentMethod,Electronic check,46,0.5014
+PaymentMethod,Electronic check,47,0.4937
+PaymentMethod,Electronic check,48,0.4927
+PaymentMethod,Electronic check,49,0.4877
+PaymentMethod,Electronic check,50,0.4804
+PaymentMethod,Electronic check,51,0.474
+PaymentMethod,Electronic check,52,0.4685
+PaymentMethod,Electronic check,53,0.4617
+PaymentMethod,Electronic check,54,0.4558
+PaymentMethod,Electronic check,55,0.4473
+PaymentMethod,Electronic check,56,0.4409
+PaymentMethod,Electronic check,57,0.4355
+PaymentMethod,Electronic check,58,0.4284
+PaymentMethod,Electronic check,59,0.4224
+PaymentMethod,Electronic check,60,0.413
+PaymentMethod,Electronic check,61,0.4044
+PaymentMethod,Electronic check,62,0.3951
+PaymentMethod,Electronic check,63,0.3893
+PaymentMethod,Electronic check,64,0.3872
+PaymentMethod,Electronic check,65,0.3783
+PaymentMethod,Electronic check,66,0.3709
+PaymentMethod,Electronic check,67,0.3601
+PaymentMethod,Electronic check,68,0.3451
+PaymentMethod,Electronic check,69,0.3383
+PaymentMethod,Electronic check,70,0.3274
+PaymentMethod,Electronic check,71,0.3184
+PaymentMethod,Electronic check,72,0.2945
+PaymentMethod,Mailed check,1,0.9196
+PaymentMethod,Mailed check,2,0.9039
+PaymentMethod,Mailed check,3,0.8897
+PaymentMethod,Mailed check,4,0.8785
+PaymentMethod,Mailed check,5,0.867
+PaymentMethod,Mailed check,6,0.8638
+PaymentMethod,Mailed check,7,0.8541
+PaymentMethod,Mailed check,8,0.8507
+PaymentMethod,Mailed check,9,0.8429
+PaymentMethod,Mailed check,10,0.8384
+PaymentMethod,Mailed check,11,0.8366
+PaymentMethod,Mailed check,12,0.8281
+PaymentMethod,Mailed check,13,0.8233
+PaymentMethod,Mailed check,14,0.8213
+PaymentMethod,Mailed check,15,0.8172
+PaymentMethod,Mailed check,16,0.8141
+PaymentMethod,Mailed check,17,0.8098
+PaymentMethod,Mailed check,18,0.8076
+PaymentMethod,Mailed check,19,0.8065
+PaymentMethod,Mailed check,20,0.8041
+PaymentMethod,Mailed check,21,0.8029
+PaymentMethod,Mailed check,22,0.7992
+PaymentMethod,Mailed check,23,0.7979
+PaymentMethod,Mailed check,24,0.7965
+PaymentMethod,Mailed check,25,0.791
+PaymentMethod,Mailed check,26,0.791
+PaymentMethod,Mailed check,27,0.7895
+PaymentMethod,Mailed check,28,0.788
+PaymentMethod,Mailed check,29,0.788
+PaymentMethod,Mailed check,30,0.7864
+PaymentMethod,Mailed check,31,0.7831
+PaymentMethod,Mailed check,32,0.7831
+PaymentMethod,Mailed check,33,0.7779
+PaymentMethod,Mailed check,34,0.7725
+PaymentMethod,Mailed check,35,0.7707
+PaymentMethod,Mailed check,36,0.7688
+PaymentMethod,Mailed check,37,0.7688
+PaymentMethod,Mailed check,38,0.7668
+PaymentMethod,Mailed check,39,0.7647
+PaymentMethod,Mailed check,40,0.7626
+PaymentMethod,Mailed check,41,0.7626
+PaymentMethod,Mailed check,42,0.7603
+PaymentMethod,Mailed check,43,0.7555
+PaymentMethod,Mailed check,44,0.7507
+PaymentMethod,Mailed check,45,0.7507
+PaymentMethod,Mailed check,46,0.7507
+PaymentMethod,Mailed check,47,0.748
+PaymentMethod,Mailed check,48,0.7395
+PaymentMethod,Mailed check,49,0.7366
+PaymentMethod,Mailed check,50,0.7366
+PaymentMethod,Mailed check,51,0.7366
+PaymentMethod,Mailed check,52,0.7366
+PaymentMethod,Mailed check,53,0.7366
+PaymentMethod,Mailed check,54,0.7366
+PaymentMethod,Mailed check,55,0.7366
+PaymentMethod,Mailed check,56,0.7366
+PaymentMethod,Mailed check,57,0.7366
+PaymentMethod,Mailed check,58,0.7366
+PaymentMethod,Mailed check,59,0.7318
+PaymentMethod,Mailed check,60,0.7318
+PaymentMethod,Mailed check,61,0.7262
+PaymentMethod,Mailed check,62,0.7262
+PaymentMethod,Mailed check,63,0.7262
+PaymentMethod,Mailed check,64,0.7262
+PaymentMethod,Mailed check,65,0.7262
+PaymentMethod,Mailed check,66,0.7262
+PaymentMethod,Mailed check,67,0.7262
+PaymentMethod,Mailed check,68,0.7262
+PaymentMethod,Mailed check,69,0.7262
+PaymentMethod,Mailed check,70,0.7262
+PaymentMethod,Mailed check,71,0.7262
+PaymentMethod,Mailed check,72,0.7262
+ChargeBand,High,1,0.9852
+ChargeBand,High,2,0.9767
+ChargeBand,High,3,0.9681
+ChargeBand,High,4,0.96
+ChargeBand,High,5,0.9531
+ChargeBand,High,6,0.9468
+ChargeBand,High,7,0.9404
+ChargeBand,High,8,0.9323
+ChargeBand,High,9,0.9271
+ChargeBand,High,10,0.9183
+ChargeBand,High,11,0.9119
+ChargeBand,High,12,0.9037
+ChargeBand,High,13,0.8955
+ChargeBand,High,14,0.8907
+ChargeBand,High,15,0.8866
+ChargeBand,High,16,0.8818
+ChargeBand,High,17,0.8765
+ChargeBand,High,18,0.8704
+ChargeBand,High,19,0.8656
+ChargeBand,High,20,0.862
+ChargeBand,High,21,0.8565
+ChargeBand,High,22,0.8522
+ChargeBand,High,23,0.8478
+ChargeBand,High,24,0.8404
+ChargeBand,High,25,0.8347
+ChargeBand,High,26,0.831
+ChargeBand,High,27,0.8284
+ChargeBand,High,28,0.8221
+ChargeBand,High,29,0.8176
+ChargeBand,High,30,0.8125
+ChargeBand,High,31,0.8079
+ChargeBand,High,32,0.8026
+ChargeBand,High,33,0.798
+ChargeBand,High,34,0.7946
+ChargeBand,High,35,0.7905
+ChargeBand,High,36,0.7878
+ChargeBand,High,37,0.7822
+ChargeBand,High,38,0.7794
+ChargeBand,High,39,0.7758
+ChargeBand,High,40,0.7708
+ChargeBand,High,41,0.7643
+ChargeBand,High,42,0.7591
+ChargeBand,High,43,0.7525
+ChargeBand,High,44,0.7509
+ChargeBand,High,45,0.7502
+ChargeBand,High,46,0.7448
+ChargeBand,High,47,0.7384
+ChargeBand,High,48,0.7344
+ChargeBand,High,49,0.7263
+ChargeBand,High,50,0.7205
+ChargeBand,High,51,0.7171
+ChargeBand,High,52,0.7127
+ChargeBand,High,53,0.7056
+ChargeBand,High,54,0.6975
+ChargeBand,High,55,0.6928
+ChargeBand,High,56,0.6862
+ChargeBand,High,57,0.6813
+ChargeBand,High,58,0.6722
+ChargeBand,High,59,0.6671
+ChargeBand,High,60,0.6618
+ChargeBand,High,61,0.6541
+ChargeBand,High,62,0.6483
+ChargeBand,High,63,0.6435
+ChargeBand,High,64,0.641
+ChargeBand,High,65,0.6329
+ChargeBand,High,66,0.6184
+ChargeBand,High,67,0.606
+ChargeBand,High,68,0.5959
+ChargeBand,High,69,0.5832
+ChargeBand,High,70,0.5651
+ChargeBand,High,71,0.5534
+ChargeBand,High,72,0.5373
+ChargeBand,Low,1,0.9509
+ChargeBand,Low,2,0.9417
+ChargeBand,Low,3,0.9315
+ChargeBand,Low,4,0.9263
+ChargeBand,Low,5,0.9222
+ChargeBand,Low,6,0.9208
+ChargeBand,Low,7,0.918
+ChargeBand,Low,8,0.9137
+ChargeBand,Low,9,0.91
+ChargeBand,Low,10,0.907
+ChargeBand,Low,11,0.9039
+ChargeBand,Low,12,0.9015
+ChargeBand,Low,13,0.8991
+ChargeBand,Low,14,0.8991
+ChargeBand,Low,15,0.8949
+ChargeBand,Low,16,0.8931
+ChargeBand,Low,17,0.8922
+ChargeBand,Low,18,0.8895
+ChargeBand,Low,19,0.8895
+ChargeBand,Low,20,0.8877
+ChargeBand,Low,21,0.8877
+ChargeBand,Low,22,0.8877
+ChargeBand,Low,23,0.8877
+ChargeBand,Low,24,0.8877
+ChargeBand,Low,25,0.8845
+ChargeBand,Low,26,0.8845
+ChargeBand,Low,27,0.8833
+ChargeBand,Low,28,0.8833
+ChargeBand,Low,29,0.881
+ChargeBand,Low,30,0.8798
+ChargeBand,Low,31,0.8774
+ChargeBand,Low,32,0.8774
+ChargeBand,Low,33,0.8762
+ChargeBand,Low,34,0.8762
+ChargeBand,Low,35,0.8762
+ChargeBand,Low,36,0.8762
+ChargeBand,Low,37,0.8748
+ChargeBand,Low,38,0.8748
+ChargeBand,Low,39,0.8734
+ChargeBand,Low,40,0.8734
+ChargeBand,Low,41,0.8734
+ChargeBand,Low,42,0.8718
+ChargeBand,Low,43,0.8718
+ChargeBand,Low,44,0.8702
+ChargeBand,Low,45,0.8685
+ChargeBand,Low,46,0.8668
+ChargeBand,Low,47,0.8668
+ChargeBand,Low,48,0.865
+ChargeBand,Low,49,0.865
+ChargeBand,Low,50,0.865
+ChargeBand,Low,51,0.865
+ChargeBand,Low,52,0.865
+ChargeBand,Low,53,0.8605
+ChargeBand,Low,54,0.8605
+ChargeBand,Low,55,0.8605
+ChargeBand,Low,56,0.8556
+ChargeBand,Low,57,0.8556
+ChargeBand,Low,58,0.8556
+ChargeBand,Low,59,0.8527
+ChargeBand,Low,60,0.8527
+ChargeBand,Low,61,0.8497
+ChargeBand,Low,62,0.8497
+ChargeBand,Low,63,0.8497
+ChargeBand,Low,64,0.8497
+ChargeBand,Low,65,0.8497
+ChargeBand,Low,66,0.8497
+ChargeBand,Low,67,0.8497
+ChargeBand,Low,68,0.8497
+ChargeBand,Low,69,0.8497
+ChargeBand,Low,70,0.8497
+ChargeBand,Low,71,0.8497
+ChargeBand,Low,72,0.8497
+ChargeBand,Medium,1,0.9239
+ChargeBand,Medium,2,0.8966
+ChargeBand,Medium,3,0.8777
+ChargeBand,Medium,4,0.8591
+ChargeBand,Medium,5,0.8448
+ChargeBand,Medium,6,0.8363
+ChargeBand,Medium,7,0.8248
+ChargeBand,Medium,8,0.8176
+ChargeBand,Medium,9,0.807
+ChargeBand,Medium,10,0.7983
+ChargeBand,Medium,11,0.7928
+ChargeBand,Medium,12,0.7854
+ChargeBand,Medium,13,0.778
+ChargeBand,Medium,14,0.7722
+ChargeBand,Medium,15,0.763
+ChargeBand,Medium,16,0.7563
+ChargeBand,Medium,17,0.7503
+ChargeBand,Medium,18,0.7461
+ChargeBand,Medium,19,0.7418
+ChargeBand,Medium,20,0.7378
+ChargeBand,Medium,21,0.7346
+ChargeBand,Medium,22,0.7264
+ChargeBand,Medium,23,0.724
+ChargeBand,Medium,24,0.7193
+ChargeBand,Medium,25,0.7145
+ChargeBand,Medium,26,0.7105
+ChargeBand,Medium,27,0.7069
+ChargeBand,Medium,28,0.706
+ChargeBand,Medium,29,0.7031
+ChargeBand,Medium,30,0.6998
+ChargeBand,Medium,31,0.6963
+ChargeBand,Medium,32,0.6908
+ChargeBand,Medium,33,0.6878
+ChargeBand,Medium,34,0.6841
+ChargeBand,Medium,35,0.6794
+ChargeBand,Medium,36,0.6761
+ChargeBand,Medium,37,0.6728
+ChargeBand,Medium,38,0.6678
+ChargeBand,Medium,39,0.6632
+ChargeBand,Medium,40,0.6598
+ChargeBand,Medium,41,0.6568
+ChargeBand,Medium,42,0.6531
+ChargeBand,Medium,43,0.6494
+ChargeBand,Medium,44,0.6475
+ChargeBand,Medium,45,0.6449
+ChargeBand,Medium,46,0.6423
+ChargeBand,Medium,47,0.6382
+ChargeBand,Medium,48,0.6361
+ChargeBand,Medium,49,0.6325
+ChargeBand,Medium,50,0.6303
+ChargeBand,Medium,51,0.6272
+ChargeBand,Medium,52,0.6249
+ChargeBand,Medium,53,0.6216
+ChargeBand,Medium,54,0.6183
+ChargeBand,Medium,55,0.6148
+ChargeBand,Medium,56,0.6139
+ChargeBand,Medium,57,0.611
+ChargeBand,Medium,58,0.609
+ChargeBand,Medium,59,0.607
+ChargeBand,Medium,60,0.6059
+ChargeBand,Medium,61,0.6059
+ChargeBand,Medium,62,0.6059
+ChargeBand,Medium,63,0.6059
+ChargeBand,Medium,64,0.6032
+ChargeBand,Medium,65,0.5988
+ChargeBand,Medium,66,0.5943
+ChargeBand,Medium,67,0.5909
+ChargeBand,Medium,68,0.5853
+ChargeBand,Medium,69,0.5831
+ChargeBand,Medium,70,0.5781
+ChargeBand,Medium,71,0.575
+ChargeBand,Medium,72,0.5703
