@@ -1,5 +1,3 @@
-# Datheon_Data_Analytics_-_Power_BI_Internship
-
 # Datheon Data Analytics & Power BI Internship
 
 **Intern:** Muoghalu .U. Christiana
