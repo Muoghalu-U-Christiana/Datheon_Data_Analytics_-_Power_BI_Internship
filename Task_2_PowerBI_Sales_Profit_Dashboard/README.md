@@ -197,3 +197,5 @@ Avg Discount % = AVERAGE('Fact Orders'[Discount])
 ## Author
 
 **Muoghalu Ukamaka Christiana**
+
+Data Analytics & Power BI Intern, Datheon
