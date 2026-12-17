@@ -1,199 +1,54 @@
-# Superstore Executive Sales & Profit Dashboard
+# Superstore Sales Analysis: Exploratory Data Analysis
 
-An interactive, two-page Power BI dashboard that turns raw Superstore sales records into an executive view of sales, profit, margin and order performance, with a second page that shows exactly where profit is made and lost.
-
-![Power BI](https://img.shields.io/badge/Power%20BI-Desktop-F2C811?logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/Language-DAX-3859C3)
-![Power Query](https://img.shields.io/badge/ETL-Power%20Query-112C85)
+**Datheon Internship Project, Task 1**
 
 ## Project Overview
+This project is an Exploratory Data Analysis (EDA) of Superstore retail sales data. It examines customer purchase volume, monthly seasonality, category-wise revenue, and discount sensitivity, and turns the results into business takeaways and recommendations.
 
-**Goal:** Transform raw sales records into an interactive executive dashboard with KPI scorecards, dynamic date slicers, regional performance treemaps and product profitability views.
-
-**What this project covers**
-
-- Cleaning the raw CSV in Power Query (removing 806 blank rows, fixing data types).
-- Modelling the data as a **star schema**: `Fact Orders`, `Dim Customers`, `Dim Products`, `Dim Date`.
-- Writing DAX measures for sales, profit, margin and year-over-year growth.
-- Building an executive summary page and a profit analysis page with synced slicers.
-- Turning the findings into practical, data-backed business recommendations.
-
----
-
-## Dashboard Preview
-
-| Executive Summary | Profit Analysis |
-|---|---|
-| ![Executive Summary](images/page1_executive_summary.png) | ![Profit Analysis](images/page2_profit_analysis.png) |
-
----
-
-## Key Insights
-
-| Metric | Value |
-|---|---|
-| Total Sales | **$2.30M** |
-| Total Profit | **$286K** |
-| Profit Margin | **12.5%** |
-| Total Orders | **5,009** |
-| Period covered | Jan 2015 to Dec 2018 |
-
-- **Growth:** Sales grew 20.4% in 2018 and profit grew 14.2%, though margin slipped slightly from 13.4% to 12.7%.
-- **Discounts drive losses:** Orders with no discount earn a 29.5% margin. Orders discounted above 20% lose money, and those above 50% lose more than they sell for (about -119% margin).
-- **Loss-making orders:** About 18.7% of order lines lose money, totalling roughly **$156K**.
-- **Weak sub-categories:** Tables, Bookcases and Supplies are the only sub-categories with negative profit.
-- **Regions:** West has the best margin (14.9%). Central is the weakest (7.9%) and gives an average discount of 24%, against 13% elsewhere.
-- **Categories:** Technology and Office Supplies earn about 17% margin. Furniture earns only 2.5%.
-
----
-
-## Dataset
-
-- **File:** `superstore_sales.csv`
-- **Rows:** 10,800 raw rows, 9,994 valid order lines after removing blank rows
-- **Fields:** order and ship dates, customer and segment, geography (country, region, state, city, postal code), product (category, sub-category, name), Sales, Quantity, Discount, Profit
-- **Source:** [Datheon Superstore dataset](https://www.datheon.in/datasets/superstore_sales.csv)
-
-### Cleaning steps (Power Query)
-
-| Issue | Action |
-|---|---|
-| 806 completely blank rows | Removed |
-| Mixed or text data types | Set explicit types for dates, decimals and whole numbers |
-| Some Product IDs map to several product names | Created a surrogate `ProductKey` |
-| Customer and product attributes repeated on every fact row | Moved to dimension tables and removed from the fact table |
-
----
-
-## Data Model
-
-The model follows a star schema, so every slicer filters the facts through one clear path.
-
-| Table | Type | Contents |
-|---|---|---|
-| `Fact Orders` | Fact | Keys, Sales, Quantity, Discount, Profit, dates, region |
-| `Dim Customers` | Dimension | Customer ID, name, segment |
-| `Dim Products` | Dimension | ProductKey, product ID, name, category, sub-category |
-| `Dim Date` | Dimension | Calendar table, marked as the date table |
-
-All relationships are one-to-many with single-direction filtering. `Dim Date[Date]` relates to `Fact Orders[Order Date]`, and Auto date/time is turned off.
-
----
-
-## DAX Measures
-
-```DAX
-Total Sales = SUM('Fact Orders'[Sales])
-
-Total Profit = SUM('Fact Orders'[Profit])
-
-Profit Margin % = DIVIDE([Total Profit], [Total Sales], 0)
-
-Total Orders = DISTINCTCOUNT('Fact Orders'[Order ID])
-
-Total Quantity = SUM('Fact Orders'[Quantity])
-
-Previous Year Sales =
-CALCULATE([Total Sales], SAMEPERIODLASTYEAR('Dim Date'[Date]))
-
-YoY Sales Growth % =
-VAR PY = [Previous Year Sales]
-RETURN IF(ISBLANK(PY), BLANK(), DIVIDE([Total Sales] - PY, PY))
-```
-
-**Profit Analysis page measures**
-
-```DAX
-Previous Year Profit =
-CALCULATE([Total Profit], SAMEPERIODLASTYEAR('Dim Date'[Date]))
-
-Profit YoY Growth % =
-VAR PY = [Previous Year Profit]
-RETURN IF(ISBLANK(PY), BLANK(), DIVIDE([Total Profit] - PY, PY))
-
-Loss-Making Lines % =
-DIVIDE(
-    CALCULATE(COUNTROWS('Fact Orders'), 'Fact Orders'[Profit] < 0),
-    COUNTROWS('Fact Orders')
-)
-
-Avg Discount % = AVERAGE('Fact Orders'[Discount])
-```
-
----
-
-## Dashboard Pages
-
-### Page 1: Executive Summary
-
-- KPI cards: Total Sales, Total Profit, Profit Margin %, Total Orders (with YoY growth)
-- Monthly sales trend
-- Treemaps: sales by region, category and sub-category
-- Slicers: date range, region, category
-
-### Page 2: Profit Analysis
-
-- KPI cards: Total Profit, Profit Margin %, Profit YoY %, Loss-Making Lines %, Avg Discount %
-- Profit by sub-category (losses highlighted in red)
-- Top 10 and bottom 10 products by profit
-- Profit matrix: Region × Category
-- Profit margin by discount band
-- Slicers synced with Page 1
-
----
-
-## Business Recommendations
-
-1. **Cap discounts at 20%.** Orders above 20% lost $135K, nearly half of total profit. Require manager approval for anything higher.
-2. **Apply the cap to the Central region first.** Reaching the company margin of 12.5% would add about $23K.
-3. **Keep selling Tables and Bookcases, but stop deep discounts.** Both make a profit at 20% off or less.
-4. **Raise Supplies prices by about 5%.** They lose money even with low discounts, so the price is too low.
-5. **Stop selling or reprice the 10 worst products.**
-6. **Promote Technology and Office Supplies**, which earn about 17% margin, and use West region pricing as the model.
-7. **Set a 15% margin target** and track Profit Margin % and Loss-Making Lines % every month.
-
-> Dollar impacts are estimates based on comparing profit above and below the 20% discount line. They assume the same orders would still happen at a lower discount.
-
----
-
-## Repository Structure
-
-```
-├── Superstore_sales_clean.pbix       # Power BI report (model, DAX, visuals)
-├── data/
-│   └── superstore_sales.csv          # Raw dataset
-├── reports/
-│   └── Superstore_Executive_Dashboard_Report.pdf
-├── docs/
-│   └── Project_Report.docx           # Full written project report
-├── images/
-│   ├── page1_executive_summary.png
-│   └── page2_profit_analysis.png
-└── README.md
-```
-
----
-
-## How to Use
-
-1. Clone or download this repository.
-2. Install [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free, Windows).
-3. Open `Superstore_sales_clean.pbix`.
-4. If Power BI asks for the data source, point it to `data/superstore_sales.csv` (Home → Transform data → Data source settings).
-5. Use the date, region and category slicers to explore. Selections carry across both pages.
-
-**To export your own PDF:** File → Export → Export to PDF.
-
----
+## Repository Contents
+| File | Description |
+|------|-------------|
+| `Superstore-Sales-Analysis.ipynb` | Jupyter Notebook with the data cleaning code, analysis, charts and findings |
+| `superstore_sales.csv` | Raw dataset |
+| `superstore_sales_cleaned.csv` | Cleaned dataset produced by the notebook |
 
 ## Tools Used
+Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook
 
-- **Power BI Desktop**: report design and interactivity
-- **Power Query**: data cleaning and shaping
-- **DAX**: measures and time intelligence
+## Data Cleaning
+- Raw file: 10,800 rows. Removed 800 invalid records where Row ID = "Yes" (all other fields blank) and 6 fully blank rows.
+- Parsed Order Date and Ship Date to datetime and validated them.
+- Filled 11 missing Postal Codes (all Burlington, Vermont) with 05401, and stored Postal Code as 5-digit text to preserve leading zeros.
+- Converted Quantity to integer.
+- Created Year, Month, Month Name and Year-Month columns for time-based analysis.
+- Final dataset: **9,994 records, 26 columns**, no missing values or duplicates.
 
----
+## Analysis Performed
+- Overall business performance (sales, profit, orders, customers, margin)
+- Sales and profit by Category, Sub-Category, Region and Customer Segment
+- Customer purchase volume and order frequency
+- Monthly trends, yearly growth and calendar-month seasonality
+- Discount sensitivity, by discount level and by discount band
 
-## Author
+## Key Findings
+1. **Technology leads, but Furniture is a profitability problem.** Technology earned the most sales (836,154) and profit (145,455). Furniture has high sales (741,999) but only a 2.49% margin, and Tables and Bookcases are loss-making.
+2. **The West leads regional performance.** West margin is 14.94%, while Central lags at 7.92% with the heaviest discounting (about 24% on average).
+3. **Consumers bring the most revenue at the lowest margin.** The segment accounts for about 51% of sales with an 11.55% margin.
+4. **Sales are strongly seasonal and growing.** September, November and December make up about 43% of sales, and February is the weakest month. Yearly sales grew from 484K (2015) to 733K (2018).
+5. **Discounts above 20% destroy profit.** Margin falls from 29.5% (no discount) to -15.3% (21-40%) and -77.4% (41-80%).
+6. **Customers buy often, but top spenders are not always profitable.** About 6 orders per customer, with a median of 128 days between orders. 155 of 793 customers have negative total profit.
+
+## Business Recommendations
+- Review pricing and costs for Furniture, especially Tables and Bookcases
+- Cap discounts and require approval above 20%
+- Review discounting in the Central region
+- Plan inventory and campaigns around the September to December peak
+- Retain repeat customers with timed offers
+- Track customer profitability alongside sales
+
+## Limitations
+The analysis is descriptive and does not prove causation. Seasonality rests on four years of data (2015-2018), and customer sales ranking is not the same as customer lifetime value.
+
+## Intern
 
 **Muoghalu .U. Christiana**
