@@ -74,9 +74,9 @@ Understand who churns, when they churn, and why, in order to support strategic r
 | Cohort Analysis | Tenure × contract churn matrix, retention curves, cohort KPIs |
 | Risk Heatmap | Churn heatmaps by service tier and the high-risk segment |
 
-![Executive Overview](images/dashboard_overview.png)
-![Cohort Analysis](images/dashboard_cohort.png)
-![Risk Heatmap](images/dashboard_risk.png)
+![Executive Overview](dashboard_Overview.png)
+![Cohort Analysis](dashboard_cohort.png)
+![Risk Heatmap](dashboard_risk.png)
 
 ## Recommendations (summary)
 
@@ -98,4 +98,5 @@ See the full report in the `reports/` folder.
 ## Intern
 
 **Muoghalu Ukamaka Christiana**
-Datheon Internship, Task 3
+
+Data Analytics & Power BI Intern, Datheon
