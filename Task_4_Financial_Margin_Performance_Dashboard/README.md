@@ -30,16 +30,16 @@ This project models the income statement (Gross Sales → Discounts → Net Sale
 ## Dashboard Preview
 
 ### Executive Overview
-![Executive Overview](images/page1_executive_overview.png)
+![Executive Overview](page1_executive_overview.jpg)
 
 ### Segment & Country Variance
-![Segment and Country Variance](images/page2_segment_country.png)
+![Segment and Country Variance](page2_segment_country.jpg)
 
 ### Product & Quarterly Performance
-![Product and Quarterly Performance](images/page3_product_quarterly.png)
+![Product and Quarterly Performance](page3_product_quarterly.jpg)
 
 ### Scenario Forecast
-![Scenario Forecast](images/page4_scenario_forecast.png)
+![Scenario Forecast](page4_scenario_forecast.jpg)
 
 ## Data Preparation
 
