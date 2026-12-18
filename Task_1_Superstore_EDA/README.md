@@ -1,5 +1,6 @@
 # Superstore Sales Analysis: Exploratory Data Analysis
-
+ A Python-based exploratory analysis of Superstore retail sales, uncovering what drives revenue and profit across categories, regions, customer segments, seasons and discount levels, and turning the results into practical business recommendations.
+ 
 ## Project Overview
 This project is an Exploratory Data Analysis (EDA) of Superstore retail sales data. It examines customer purchase volume, monthly seasonality, category-wise revenue, and discount sensitivity, and turns the results into business takeaways and recommendations.
 
