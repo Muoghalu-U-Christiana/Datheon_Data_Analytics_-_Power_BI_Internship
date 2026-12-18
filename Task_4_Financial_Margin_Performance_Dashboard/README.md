@@ -27,6 +27,20 @@ This project models the income statement (Gross Sales → Discounts → Net Sale
 | Product & Quarterly | COGS variance and cost share by product line, quarterly profit and net sales |
 | Scenario Forecast | Sliders for volume, discount and COGS changes with live scenario profit |
 
+## Dashboard Preview
+
+### Executive Overview
+![Executive Overview](images/page1_executive_overview.png)
+
+### Segment & Country Variance
+![Segment and Country Variance](images/page2_segment_country.png)
+
+### Product & Quarterly Performance
+![Product and Quarterly Performance](images/page3_product_quarterly.png)
+
+### Scenario Forecast
+![Scenario Forecast](images/page4_scenario_forecast.png)
+
 ## Data Preparation
 
 - Loaded the `financials` Excel table through Power Query.
