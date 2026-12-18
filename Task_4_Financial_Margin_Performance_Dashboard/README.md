@@ -104,7 +104,7 @@ These targets are illustrative assumptions. Budget gross sales are set equal to 
 ```
 ├── financial_sample.xlsx            # Source dataset
 ├── Financial_KPI_Dashboard.pbix     # Power BI report
-├── Financial_KPI_Dashboard.pdf      # Exported dashboard pages
+├── Financial_KPI_Dashboard.jpg      # Exported dashboard pages
 ├── Executive_Report                 # Written report
 └── README.md
 ```
