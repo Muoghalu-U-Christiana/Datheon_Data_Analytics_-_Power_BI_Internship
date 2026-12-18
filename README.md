@@ -1,6 +1,7 @@
 # Datheon Data Analytics & Power BI Internship
 
-**Intern:** Muoghalu .U. Christiana
+**Intern:** Muoghalu Ukamaka Christiana
+
 **Program:** Datheon Data Analytics & Power BI Internship
 
 This repository contains my completed project deliverables, covering exploratory data analysis, business intelligence dashboards, customer analytics, and financial performance reporting.
@@ -17,4 +18,4 @@ This repository contains my completed project deliverables, covering exploratory
 Each folder has its own README and an executive report summarizing the work.
 
 ## Contact
-[Your LinkedIn URL] 
+LinkedIn - www.linkedin.com/in/muoghalu-ukamaka-christiana-aa425839a
